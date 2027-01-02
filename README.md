@@ -23,7 +23,7 @@
 ## Contribution
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zichunyu5410&theme=default)
 
-- Ture Fact：If you think learning is expensive, try ignorance — the cost of ignorance will teach you how cheap learning is.
+# - True Fact：If you think learning is expensive, try ignorance — the cost of ignorance will teach you how cheap learning is.
 
 
 ## 📫 How to reach me
