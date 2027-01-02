@@ -16,9 +16,8 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 
-## Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=你的用户名&show_icons=true&theme=radical)
-
+## Contribution
+![Contribution Graph](https://ghchart.rshah.org/409ba5/zichunyu5410)
 
 
 - Ture Fact：If you think learning is expensive, try ignorance — the cost of ignorance will teach you how cheap learning is.
