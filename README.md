@@ -17,8 +17,7 @@
 
 
 ## Contribution
-![Contribution Graph](https://ghchart.rshah.org/409ba5/zichunyu5410)
-
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zichunyu5410&theme=default)
 
 - Ture Fact：If you think learning is expensive, try ignorance — the cost of ignorance will teach you how cheap learning is.
 
